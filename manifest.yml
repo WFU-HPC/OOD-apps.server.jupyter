@@ -1,0 +1,15 @@
+---
+name: Jupyter
+category: Interactive Apps
+subcategory: "00. Programming and IDEs"
+role: batch_connect
+description: |
+  This app will launch a Jupyter Notebook server on one or more nodes.
+metadata:
+  field_of_science:
+    - "physics"
+  class_phy262: "PHY262"
+  class_phy266: "PHY266"
+  profile_msba: "Data Exploration"
+tile:
+  sub_caption: ""
