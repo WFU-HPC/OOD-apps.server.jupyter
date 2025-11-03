@@ -79,6 +79,7 @@ c.NotebookApp.allow_origin = '*'
 c.NotebookApp.notebook_dir = '<%= working_dir.to_s %>'
 c.NotebookApp.disable_check_xsrf = True
 c.NotebookApp.open_browser = False
+c.NotebookApp.iopub_data_rate_limit=1.0e10
 
 c.ServerApp.ip = '*'
 c.ServerApp.port = ${port}
@@ -89,5 +90,6 @@ c.ServerApp.allow_origin = '*'
 c.ServerApp.root_dir = '<%= working_dir.to_s %>'
 c.ServerApp.disable_check_xsrf = True
 c.ServerApp.open_browser = False
+c.ServerApp.iopub_data_rate_limit=1.0e10
 EOL
 )
